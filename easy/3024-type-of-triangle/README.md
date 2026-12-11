@@ -6,7 +6,7 @@
 - **Language:** Java
 - **Runtime:** 0 ms
 - **Memory:** 43.8 MB
-- **Solved At (IST):** 2026-07-24T18:53:10+05:30
+- **Solved At (IST):** 2026-07-24T18:55:15+05:30
 
 ## Approach & Methods
 <!-- Tags: Array, Math, Sorting, Polygons -->
