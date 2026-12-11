@@ -9,7 +9,7 @@ class Solution {
                 D+=1;
             }else if(moves.charAt(i)=='R'){
                 R+=1;
-            }else if(moves.charAt(i)=='L'){
+            }else{
                 L+=1;
             }
         }
