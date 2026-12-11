@@ -1,7 +1,8 @@
 class Solution {
     public boolean judgeCircle(String moves) {
         int UD=0,LR=0;
-        for(int i=0;i<moves.length();i++){
+        int c=moves.length();
+        for(int i=0;i<c;i++){
             char ch = moves.charAt(i);
             if(ch=='U'){
                 UD+=1;
