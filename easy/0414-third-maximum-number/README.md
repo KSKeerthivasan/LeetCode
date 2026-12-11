@@ -4,9 +4,9 @@
 - **Difficulty:** Easy
 - **Topic Tags:** `Array`, `Sorting`
 - **Language:** Java
-- **Runtime:** 4 ms
-- **Memory:** 44.6 MB
-- **Solved At (IST):** 2026-11-08T17:11:43+05:30
+- **Runtime:** 1 ms
+- **Memory:** 44.3 MB
+- **Solved At (IST):** 2026-11-08T17:16:48+05:30
 
 ## Approach & Methods
 <!-- Tags: Array, Sorting -->
