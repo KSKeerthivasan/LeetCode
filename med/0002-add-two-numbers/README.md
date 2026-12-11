@@ -4,9 +4,9 @@
 - **Difficulty:** Medium
 - **Topic Tags:** `Linked List`, `Math`, `Recursion`
 - **Language:** Java
-- **Runtime:** 3 ms
-- **Memory:** 45.8 MB
-- **Solved At (IST):** 2026-12-11T12:20:36+05:30
+- **Runtime:** 2 ms
+- **Memory:** 45.9 MB
+- **Solved At (IST):** 2026-12-11T12:21:42+05:30
 
 ## Approach & Methods
 <!-- Tags: Linked List, Math, Recursion -->

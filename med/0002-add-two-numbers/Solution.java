@@ -24,8 +24,7 @@ class Solution {
                 l2=l2.next;
             }
             carry=sum/10;
-            sum%=10;
-            curr.next = new ListNode(sum);
+            curr.next = new ListNode(sum%10);
             curr=curr.next;
         }
         if(carry==1){
