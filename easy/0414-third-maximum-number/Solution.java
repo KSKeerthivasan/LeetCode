@@ -6,10 +6,10 @@ class Solution {
         long third = Long.MIN_VALUE;
 
         for(int i=0;i<nums.length;i++){
-            if(nums[i]==first||nums[i]==second||nums[i]==third){
-                continue;
-            }
-            else if(nums[i]>first){
+            // if(nums[i]==first||nums[i]==second||nums[i]==third){
+            //     continue;
+            // }
+            if(nums[i]>first){
                 third = second;
                 second=first;
                 first= nums[i];
