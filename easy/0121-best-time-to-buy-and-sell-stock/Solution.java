@@ -66,8 +66,9 @@ class Solution {
             if(prices[i]<min_so_far){
                 min_so_far=prices[i];
             }
-            if(profit<prices[i]-min_so_far){
-                profit=prices[i]-min_so_far;
+            int amt=prices[i]-min_so_far;
+            if(profit<amt){
+                profit=amt;
             }
         }
         return profit;
