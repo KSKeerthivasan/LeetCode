@@ -4,9 +4,9 @@
 - **Difficulty:** Easy
 - **Topic Tags:** `String`, `Simulation`
 - **Language:** Java
-- **Runtime:** 9 ms
+- **Runtime:** 8 ms
 - **Memory:** 45.4 MB
-- **Solved At (IST):** 2026-07-26T23:26:44+05:30
+- **Solved At (IST):** 2026-07-26T23:28:48+05:30
 
 ## Approach & Methods
 <!-- Tags: String, Simulation -->
