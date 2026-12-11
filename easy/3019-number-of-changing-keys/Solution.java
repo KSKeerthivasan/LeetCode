@@ -9,12 +9,6 @@ class Solution {
                 value =c;
             }
         }
-        // for(int i=1;i<s.length();i++){
-        //     if(value !=s.charAt(i)){
-        //         count++;
-        //     }
-        //     value=s.charAt(i);
-        // }
         return count;
     }
 }

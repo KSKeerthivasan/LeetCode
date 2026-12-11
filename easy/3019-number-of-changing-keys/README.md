@@ -4,9 +4,9 @@
 - **Difficulty:** Easy
 - **Topic Tags:** `String`
 - **Language:** Java
-- **Runtime:** 1 ms
-- **Memory:** 43.4 MB
-- **Solved At (IST):** 2026-07-24T18:40:47+05:30
+- **Runtime:** 2 ms
+- **Memory:** 43.2 MB
+- **Solved At (IST):** 2026-07-24T18:41:08+05:30
 
 ## Approach & Methods
 <!-- Tags: String -->
