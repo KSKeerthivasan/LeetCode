@@ -1,13 +1,4 @@
 class Solution {
-    public static String tri_finder(int[] nums){
-        if(nums[0]==nums[1]&&nums[0]==nums[2]){
-            return "equilateral";
-        }else if(nums[0]==nums[1] || nums[0]==nums[2] || nums[1]==nums[2]){
-            return "isosceles";
-        }else{
-            return "scalene";
-        }
-    }
     public String triangleType(int[] nums) {
         String tri="";
         int side1=nums[0]+nums[1];
@@ -20,7 +11,13 @@ class Solution {
         }else if(side3<=nums[1]){
             return "none";
         }
-        String c=tri_finder(nums);
-        return c;
+
+        if(nums[0]==nums[1]&&nums[0]==nums[2]){
+            return "equilateral";
+        }else if(nums[0]==nums[1] || nums[0]==nums[2] || nums[1]==nums[2]){
+            return "isosceles";
+        }else{
+            return "scalene";
+        }
     }
 }

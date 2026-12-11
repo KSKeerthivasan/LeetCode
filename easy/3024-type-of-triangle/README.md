@@ -4,9 +4,9 @@
 - **Difficulty:** Easy
 - **Topic Tags:** `Array`, `Math`, `Sorting`, `Polygons`
 - **Language:** Java
-- **Runtime:** 1 ms
-- **Memory:** 44 MB
-- **Solved At (IST):** 2026-07-24T18:52:25+05:30
+- **Runtime:** 0 ms
+- **Memory:** 43.8 MB
+- **Solved At (IST):** 2026-07-24T18:53:10+05:30
 
 ## Approach & Methods
 <!-- Tags: Array, Math, Sorting, Polygons -->
