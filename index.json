@@ -1,0 +1,346 @@
+[
+  {
+    "id": 2,
+    "padded_id": "0002",
+    "title": "Add Two Numbers",
+    "slug": "add-two-numbers",
+    "difficulty": "Medium",
+    "folder": "med",
+    "path": "med/0002-add-two-numbers",
+    "tags": [
+      "Linked List",
+      "Math",
+      "Recursion"
+    ],
+    "runtime": "2 ms",
+    "memory": "45.9 MB",
+    "solved_at": "2026-12-11T12:23:26+05:30",
+    "code_sha256": "d4c555af71da702cca573357d191ed6b4d0faa04faed9c66e99ec37fbde01223"
+  },
+  {
+    "id": 19,
+    "padded_id": "0019",
+    "title": "Remove Nth Node From End of List",
+    "slug": "remove-nth-node-from-end-of-list",
+    "difficulty": "Medium",
+    "folder": "med",
+    "path": "med/0019-remove-nth-node-from-end-of-list",
+    "tags": [
+      "Linked List",
+      "Two Pointers"
+    ],
+    "runtime": "0 ms",
+    "memory": "42.8 MB",
+    "solved_at": "2026-12-11T14:38:36+05:30",
+    "code_sha256": "5442a60d1090a9c866f9d660f60fcd9c6626de9421f3fce5e19b75b76de1c171"
+  },
+  {
+    "id": 121,
+    "padded_id": "0121",
+    "title": "Best Time to Buy and Sell Stock",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/0121-best-time-to-buy-and-sell-stock",
+    "tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "runtime": "2 ms",
+    "memory": "94.1 MB",
+    "solved_at": "2026-11-08T13:17:51+05:30",
+    "code_sha256": "2ba8944606ca831614cbc7ad860f50fc0a4f5f7aabaefe270fa33587b332770e"
+  },
+  {
+    "id": 283,
+    "padded_id": "0283",
+    "title": "Move Zeroes",
+    "slug": "move-zeroes",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/0283-move-zeroes",
+    "tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "runtime": "2 ms",
+    "memory": "47 MB",
+    "solved_at": "2026-11-08T13:50:07+05:30",
+    "code_sha256": "b774a89de9758603ba9d872e45abd404069a5b5ee7703f7b743bd360451fb2cb"
+  },
+  {
+    "id": 371,
+    "padded_id": "0371",
+    "title": "Sum of Two Integers",
+    "slug": "sum-of-two-integers",
+    "difficulty": "Medium",
+    "folder": "med",
+    "path": "med/0371-sum-of-two-integers",
+    "tags": [
+      "Math",
+      "Bit Manipulation"
+    ],
+    "runtime": "0 ms",
+    "memory": "42.4 MB",
+    "solved_at": "2026-08-09T18:15:55+05:30",
+    "code_sha256": "978ffed4065d93bb648ee94587478095bb345f2a36d24bb79556308e1d8d4fd7"
+  },
+  {
+    "id": 414,
+    "padded_id": "0414",
+    "title": "Third Maximum Number",
+    "slug": "third-maximum-number",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/0414-third-maximum-number",
+    "tags": [
+      "Array",
+      "Sorting"
+    ],
+    "runtime": "1 ms",
+    "memory": "44.1 MB",
+    "solved_at": "2026-11-08T17:21:30+05:30",
+    "code_sha256": "a335a329f34fa81045b65c41f5da87a9bcc1174cfa61a7acb8fe0f24188c70a9"
+  },
+  {
+    "id": 509,
+    "padded_id": "0509",
+    "title": "Fibonacci Number",
+    "slug": "fibonacci-number",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/0509-fibonacci-number",
+    "tags": [
+      "Math",
+      "Dynamic Programming",
+      "Recursion",
+      "Memoization"
+    ],
+    "runtime": "0 ms",
+    "memory": "41.5 MB",
+    "solved_at": "2026-10-21T14:38:38+05:30",
+    "code_sha256": "b056c8384a0a60fe6f8e9c738a26acb4ffd59e277f29f1e2fd1f10cfca990189"
+  },
+  {
+    "id": 628,
+    "padded_id": "0628",
+    "title": "Maximum Product of Three Numbers",
+    "slug": "maximum-product-of-three-numbers",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/0628-maximum-product-of-three-numbers",
+    "tags": [
+      "Array",
+      "Math",
+      "Sorting"
+    ],
+    "runtime": "16 ms",
+    "memory": "48 MB",
+    "solved_at": "2026-07-27T09:22:55+05:30",
+    "code_sha256": "2adcb8bf2f20d42b25bffcc2062c9fb89c40364d0082980bc2fe458063ef0f1d"
+  },
+  {
+    "id": 657,
+    "padded_id": "0657",
+    "title": "Robot Return to Origin",
+    "slug": "robot-return-to-origin",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/0657-robot-return-to-origin",
+    "tags": [
+      "String",
+      "Simulation"
+    ],
+    "runtime": "5 ms",
+    "memory": "45.3 MB",
+    "solved_at": "2026-07-26T23:42:22+05:30",
+    "code_sha256": "82f4357e7a94de9530d79fe9e0d2d85111441d50eeb616a5e49d87b0e4f0bc92"
+  },
+  {
+    "id": 876,
+    "padded_id": "0876",
+    "title": "Middle of the Linked List",
+    "slug": "middle-of-the-linked-list",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/0876-middle-of-the-linked-list",
+    "tags": [
+      "Linked List",
+      "Two Pointers"
+    ],
+    "runtime": "0 ms",
+    "memory": "42.2 MB",
+    "solved_at": "2026-12-09T19:55:32+05:30",
+    "code_sha256": "cba40c9aa16fb8c9ca8fbbcdb40e02cf8bbbc6e5e42e907d591ce75014030a78"
+  },
+  {
+    "id": 1295,
+    "padded_id": "1295",
+    "title": "Find Numbers with Even Number of Digits",
+    "slug": "find-numbers-with-even-number-of-digits",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/1295-find-numbers-with-even-number-of-digits",
+    "tags": [
+      "Array",
+      "Math"
+    ],
+    "runtime": "1 ms",
+    "memory": "44.4 MB",
+    "solved_at": "2026-10-25T19:25:23+05:30",
+    "code_sha256": "35acf3ab6d45094f0500a4a9c6fe7a01a9f3cf057096b2e86d53f1daa48e268c"
+  },
+  {
+    "id": 1480,
+    "padded_id": "1480",
+    "title": "Running Sum of 1d Array",
+    "slug": "running-sum-of-1d-array",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/1480-running-sum-of-1d-array",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ],
+    "runtime": "0 ms",
+    "memory": "43.7 MB",
+    "solved_at": "2026-10-17T09:15:56+05:30",
+    "code_sha256": "817042438b9c42ea8f108a78ca6276cdd74b5ad7f72622376a5106dc91c84988"
+  },
+  {
+    "id": 1486,
+    "padded_id": "1486",
+    "title": "XOR Operation in an Array",
+    "slug": "xor-operation-in-an-array",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/1486-xor-operation-in-an-array",
+    "tags": [
+      "Math",
+      "Bit Manipulation"
+    ],
+    "runtime": "0 ms",
+    "memory": "42.4 MB",
+    "solved_at": "2026-07-24T18:22:12+05:30",
+    "code_sha256": "760f972821cac05ffd8947f1c3584227cd680dd4c9c97e961e338cc08fd66a91"
+  },
+  {
+    "id": 1672,
+    "padded_id": "1672",
+    "title": "Richest Customer Wealth",
+    "slug": "richest-customer-wealth",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/1672-richest-customer-wealth",
+    "tags": [
+      "Array",
+      "Matrix"
+    ],
+    "runtime": "0 ms",
+    "memory": "44.1 MB",
+    "solved_at": "2026-10-25T18:54:44+05:30",
+    "code_sha256": "420f10ae5171504f58b38dcd928eca1b7a146771d762e036dccf0469f109e983"
+  },
+  {
+    "id": 1920,
+    "padded_id": "1920",
+    "title": "Build Array from Permutation",
+    "slug": "build-array-from-permutation",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/1920-build-array-from-permutation",
+    "tags": [
+      "Array",
+      "Simulation"
+    ],
+    "runtime": "1 ms",
+    "memory": "46.8 MB",
+    "solved_at": "2026-10-21T14:28:05+05:30",
+    "code_sha256": "00038dee5de24a8c0737ba3a41b751417aa878aeb127237b6daefaf62384ba42"
+  },
+  {
+    "id": 2894,
+    "padded_id": "2894",
+    "title": "Divisible and Non-divisible Sums Difference",
+    "slug": "divisible-and-non-divisible-sums-difference",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/2894-divisible-and-non-divisible-sums-difference",
+    "tags": [
+      "Math"
+    ],
+    "runtime": "1 ms",
+    "memory": "42 MB",
+    "solved_at": "2026-07-24T17:58:17+05:30",
+    "code_sha256": "452eebc59189c58bbffdff60491d0d31f3a41f25c5a4b7a6edd4bc8612905af8"
+  },
+  {
+    "id": 2942,
+    "padded_id": "2942",
+    "title": "Find Words Containing Character",
+    "slug": "find-words-containing-character",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/2942-find-words-containing-character",
+    "tags": [
+      "Array",
+      "String"
+    ],
+    "runtime": "1 ms",
+    "memory": "46 MB",
+    "solved_at": "2026-07-24T21:35:12+05:30",
+    "code_sha256": "bef62ac95a53b5418ec5e86903df0f8346d2af19cfda56112e4f46771cca1c89"
+  },
+  {
+    "id": 3019,
+    "padded_id": "3019",
+    "title": "Number of Changing Keys",
+    "slug": "number-of-changing-keys",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/3019-number-of-changing-keys",
+    "tags": [
+      "String"
+    ],
+    "runtime": "2 ms",
+    "memory": "43.2 MB",
+    "solved_at": "2026-07-24T18:41:08+05:30",
+    "code_sha256": "5ab322850589184191ff30eeb1b70562308c74fe37cd9edaf60ab1c11e48c8d4"
+  },
+  {
+    "id": 3024,
+    "padded_id": "3024",
+    "title": "Type of Triangle",
+    "slug": "type-of-triangle",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/3024-type-of-triangle",
+    "tags": [
+      "Array",
+      "Math",
+      "Sorting",
+      "Polygons"
+    ],
+    "runtime": "0 ms",
+    "memory": "43.8 MB",
+    "solved_at": "2026-07-24T18:55:15+05:30",
+    "code_sha256": "1b8066be037745c71dd45416acc6c251d458470a9d79170a273511e0861284f2"
+  },
+  {
+    "id": 3232,
+    "padded_id": "3232",
+    "title": "Find if Digit Game Can Be Won",
+    "slug": "find-if-digit-game-can-be-won",
+    "difficulty": "Easy",
+    "folder": "easy",
+    "path": "easy/3232-find-if-digit-game-can-be-won",
+    "tags": [
+      "Array",
+      "Math"
+    ],
+    "runtime": "1 ms",
+    "memory": "45.6 MB",
+    "solved_at": "2026-07-25T16:22:01+05:30",
+    "code_sha256": "2b32e295b3afb059317fd5d7ae57ba14142a85ef83b25db41e933b0f12a3741a"
+  }
+]
