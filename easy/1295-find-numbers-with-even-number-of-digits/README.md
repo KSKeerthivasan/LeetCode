@@ -5,8 +5,8 @@
 - **Topic Tags:** `Array`, `Math`
 - **Language:** Java
 - **Runtime:** 1 ms
-- **Memory:** 44.2 MB
-- **Solved At (IST):** 2026-10-25T19:22:49+05:30
+- **Memory:** 44 MB
+- **Solved At (IST):** 2026-10-25T19:23:24+05:30
 
 ## Approach & Methods
 <!-- Tags: Array, Math -->
