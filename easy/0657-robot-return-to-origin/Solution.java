@@ -2,6 +2,9 @@ class Solution {
     public boolean judgeCircle(String moves) {
         int UD=0,LR=0;
         int c=moves.length();
+        if(c%2!=0){
+            return false;
+        }
         for(int i=0;i<c;i++){
             char ch = moves.charAt(i);
             if(ch=='U'){
