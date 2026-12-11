@@ -6,7 +6,7 @@
 - **Language:** Java
 - **Runtime:** 2 ms
 - **Memory:** 45.9 MB
-- **Solved At (IST):** 2026-12-11T12:21:42+05:30
+- **Solved At (IST):** 2026-12-11T12:23:26+05:30
 
 ## Approach & Methods
 <!-- Tags: Linked List, Math, Recursion -->
