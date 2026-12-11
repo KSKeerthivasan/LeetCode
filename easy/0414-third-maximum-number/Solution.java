@@ -5,21 +5,21 @@ class Solution {
         long second = Long.MIN_VALUE;
         long third = Long.MIN_VALUE;
 
-        for(int i=0;i<nums.length;i++){
+        for(int num:nums){
             // if(nums[i]==first||nums[i]==second||nums[i]==third){
             //     continue;
             // }
-            if(nums[i]>first){
+            if(num>first){
                 third = second;
                 second=first;
-                first= nums[i];
+                first= num;
             }
-            else if(nums[i]<first && nums[i]>second){
+            else if(num<first && num>second){
                 third=second;
-                second=nums[i];
+                second=num;
             }
-            else if(nums[i]<second && nums[i]>third){
-                third=nums[i];
+            else if(num<second && num>third){
+                third=num;
             }
         }
         if(third==Long.MIN_VALUE){
