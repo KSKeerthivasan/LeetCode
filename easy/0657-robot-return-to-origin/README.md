@@ -5,8 +5,8 @@
 - **Topic Tags:** `String`, `Simulation`
 - **Language:** Java
 - **Runtime:** 8 ms
-- **Memory:** 45.6 MB
-- **Solved At (IST):** 2026-07-26T23:31:12+05:30
+- **Memory:** 45.3 MB
+- **Solved At (IST):** 2026-07-26T23:33:30+05:30
 
 ## Approach & Methods
 <!-- Tags: String, Simulation -->
